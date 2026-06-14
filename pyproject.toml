@@ -32,12 +32,12 @@ dev = [
     "pre-commit==4.6.0",
     "safety==3.7.0",
     "bandit==1.9.4",
-    "pip-audit==2.10.0",
+    "pip-audit==2.10.1",
 ]
 security = [
   "safety==3.7.0",
   "bandit==1.9.4",
-  "pip-audit==2.10.0",
+  "pip-audit==2.10.1",
 ]
 
 [tool.pytest.ini_options]
@@ -210,5 +210,5 @@ dev = [
     "pre-commit==4.6.0",
     "safety==3.7.0",
     "bandit==1.9.4",
-    "pip-audit==2.10.0",
+    "pip-audit==2.10.1",
 ]
