@@ -5,7 +5,7 @@ description = "Home Assistant custom integration for Pixelblaze WiFi LED control
 readme = "README.md"
 requires-python = ">=3.13.2,<3.15"
 dependencies = [
-  "pixelblaze-client==1.1.7",
+  "pixelblaze-client==1.1.8",
 ]
 
 [build-system]
